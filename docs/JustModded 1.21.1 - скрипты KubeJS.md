@@ -22,8 +22,9 @@
 | `server_scripts/02_create_integration.js` | Обработка олова в Create |
 | `server_scripts/04_duplicates.js` | Перекрафт одинаковых предметов из разных модов |
 | `client_scripts/hide_duplicates.js` | Скрывает заменённые дубли из JEI |
-| `server_scripts/10_progression_recipes.js` | Рецепты ступеней прогрессии (подробно - файл "прогрессия") |
+| `server_scripts/10_progression_recipes.js` | Рецепты ступеней прогрессии, магическая ветка Iron's Spells и связи магии с Create (подробно - файл "прогрессия") |
 | `client_scripts/progression_hints.js` | Страницы "как получить и зачем" в JEI (подсказок в описаниях предметов нет) |
+| `data/create/data_maps/item/superheated_blaze_burner_fuels.json` | Пепельная эссенция Iron's Spells разжигает горелку ифрита до синего пламени |
 | `startup_scripts/copper_equipment.js` | Прочность и защита медных инструментов и брони Caverns & Chasms |
 | `data/…` (391 файл) | Отключение генерации руды-дубля, починка лута, отключение битых рецептов и лут-таблиц |
 | `server_scripts/main.js`, `client_scripts/main.js` | Шаблоны KubeJS, оставлены как были |

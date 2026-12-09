@@ -19,9 +19,12 @@
 | Файл | Что делает |
 |---|---|
 | `server_scripts/01_unify_materials.js` | Унификация металлов-дублей |
-| `server_scripts/02_create_integration.js` | Обработка олова в Create |
+| `server_scripts/02_create_integration.js` | Обработка олова в Create, дробление руд шпинели, бирюзы, мифрила, морской латуни и серебра душ |
+| `server_scripts/03_mod_links.js` | Связи модов: свинцовая дробь, медные ботинки водолаза, бутылка молнии (зарядка), замороженная кость (заморозка), зачарованная книга в эссенцию (жернова), светлячки в банку, камни Caverns & Chasms как фокусы жезлов и школ магии |
 | `server_scripts/04_duplicates.js` | Перекрафт одинаковых предметов из разных модов |
 | `client_scripts/hide_duplicates.js` | Скрывает заменённые дубли из JEI |
+| `client_scripts/hide_uncraftable.js` | Скрывает из JEI 114 предметов совместимости Enchanted Wands and Tomes для модов, которых нет в сборке |
+| `data/justmodded/tags/item/wand_focus.json` | Фокусы жезлов: аметист, шпинель, бирюза |
 | `server_scripts/10_progression_recipes.js` | Рецепты ступеней прогрессии, магическая ветка Iron's Spells и связи магии с Create (подробно - файл "прогрессия") |
 | `client_scripts/progression_hints.js` | Страницы "как получить и зачем" в JEI (подсказок в описаниях предметов нет) |
 | `data/create/data_maps/item/superheated_blaze_burner_fuels.json` | Пепельная эссенция Iron's Spells разжигает горелку ифрита до синего пламени |

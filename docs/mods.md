@@ -1,6 +1,6 @@
 # JustModded 1.21.1 - список модов
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 121 файл модов (Scorched Guns и Framework удалены 08.12.2026; Iron's Spells, Locator Bar и Bone Blocks добавлены)
+Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 125 файлов модов (09.12.2026 добавлены Nostalgic Tweaks, Just Zoom, Xaero's World Map, Re-Etched и Konkrete, убран Fog)
 
 Тематика: **Ванила+ с Create и нотками Minecraft Beta.**
 - **Ванила+** - мир, расширенный в ванильном стиле: моды Team Abnormals (природа, еда, декор), Quark, Supplementaries, Farmer's Delight;
@@ -28,6 +28,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 121 файл модов (Sco
 - Dynamic FPS
 - Particle Rain
 - Cubes Without Borders
+- Xaero's World Map
 - Mouse Tweaks
 - Controlling
 - Searchables
@@ -127,6 +128,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 121 файл модов (Sco
 | **Etched** | Свои пластинки с музыкой по ссылке, альбомы, проигрыватели |
 | **Mannequins** | Манекены, которым можно задавать позы |
 | **Bone Blocks** | Блоки из костей: полированные костяные блоки, кирпичи, большой череп |
+| **Re-Etched** | Исправления и доработки Etched для 1.21.1 |
 
 ## ✨ Зачарования и магия
 
@@ -156,6 +158,9 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 121 файл модов (Sco
 | **No Chat Reports** | Отключает подпись сообщений и систему жалоб на чат |
 | **KubeJS** | Свои скрипты: менять рецепты, добавлять предметы. Сейчас скриптов нет, только пустые шаблоны |
 | **Locator Bar** | Полоса над хотбаром показывает направление к другим игрокам (как в новых версиях) |
+| **Just Zoom** | Приближение на Z, без подзорной трубы |
+| **Xaero's World Map** [клиент] | Карта мира на M. Метки ставит только Xaero's Minimap, его в сборке нет |
+| **Nostalgic Tweaks** | Вид Minecraft Beta 1.7: небо, звёзды, свет, туман, меню. Механики на сервере ванильные, внешний вид каждый игрок настраивает себе сам |
 
 ## ⚡ Оптимизация и графика
 
@@ -205,3 +210,4 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 121 файл модов (Sco
 | **mezz_config** | JEI |
 | **Iron's Lib** | Iron's Spells |
 | **Player Animator** | Анимации игрока при колдовстве (Iron's Spells) |
+| **Konkrete** | Just Zoom |

@@ -19,12 +19,14 @@
 | Файл | Что делает |
 |---|---|
 | `server_scripts/01_unify_materials.js` | Унификация металлов-дублей |
-| `server_scripts/02_create_integration.js` | Обработка олова в Create, дробление руд шпинели, бирюзы, мифрила, морской латуни и серебра душ |
+| `server_scripts/02_create_integration.js` | Обработка олова в Create, дробление руд шпинели, бирюзы, мифрила, морской латуни и серебра душ, андезитовый корпус из брёвен других модов |
 | `server_scripts/03_mod_links.js` | Связи модов: свинцовая дробь, медные ботинки водолаза, бутылка молнии (зарядка), замороженная кость (заморозка), зачарованная книга в эссенцию (жернова), светлячки в банку, камни Caverns & Chasms как фокусы жезлов и школ магии |
 | `server_scripts/04_duplicates.js` | Перекрафт одинаковых предметов из разных модов |
 | `client_scripts/hide_duplicates.js` | Скрывает заменённые дубли из JEI |
 | `client_scripts/hide_uncraftable.js` | Скрывает из JEI 114 предметов совместимости Enchanted Wands and Tomes для модов, которых нет в сборке |
 | `data/justmodded/tags/item/wand_focus.json` | Фокусы жезлов: аметист, шпинель, бирюза |
+| `server_scripts/20_unify_industrial_iron.js` | Промышленная обшивка Design n Decor заменена промышленным железом Create во всех рецептах |
+| `data/naturalist/neoforge/biome_modifier/` | Отменяет удаление Naturalist свиней из лесов и домашних животных из саванн и болот |
 | `server_scripts/10_progression_recipes.js` | Рецепты ступеней прогрессии, магическая ветка Iron's Spells и связи магии с Create (подробно - файл "прогрессия") |
 | `client_scripts/progression_hints.js` | Страницы "как получить и зачем" в JEI (подсказок в описаниях предметов нет) |
 | `data/create/data_maps/item/superheated_blaze_burner_fuels.json` | Пепельная эссенция Iron's Spells разжигает горелку ифрита до синего пламени |
@@ -74,9 +76,13 @@ Create дробит оловянную руду и сырое олово Caverns
 
 Олово C&C нужно для бронзы Create Big Cannons (`alloy_bronze_tin`), так что теперь бронзу можно полностью автоматизировать.
 
+**Андезитовый корпус.** Create делает его андезитовым сплавом по обтёсанному бревну или древесине из тегов `c:stripped_logs` и `c:stripped_woods`. Большинство модов (Atmospheric, Environmental, Autumnity, Quark, Windswept, Upgrade Aquatic и другие, 52 вида) туда свои брёвна не кладут. Скрипт добавляет в теги все обтёсанные брёвна и древесину по имени (`stripped_..._log`, `_stem`, `_wood`, `_hyphae`). Выветренная сосна Windswept не обтёсанная, для неё отдельный рецепт корпуса (бревно и древесина).
+
+**Промышленное железо (`20_unify_industrial_iron.js`).** Блок промышленной обшивки Design n Decor - дубль блока промышленного железа Create. Рецепты, где он нужен или получается, теперь используют блок Create. Лишние рецепты камнереза убраны, остался рецепт Create: 1 железный слиток - 2 блока. Старый блок скрыт из JEI и перекрафчивается в блок Create 1:1 в любом верстаке. Уже поставленные блоки остаются. После `/reload` в логе KubeJS должна быть строка `[industrial-unify] Validation PASS`.
+
 ## 3. Починка сломанных рецептов
 
-Раньше здесь чинились рецепты и лут Scorched Guns (`03_fixes.js`, `data/scguns/`). Мод удалён 08.12.2026, файлы перенесены в `backup_removed_scguns_2026-12-08/` рядом с `.minecraft`.
+Раньше здесь чинились рецепты и лут Scorched Guns (`03_fixes.js`, `data/scguns/`). Мод удалён 08.12.2026, файлы удалены.
 
 ## 4. Одинаковые предметы (`04_duplicates.js`)
 

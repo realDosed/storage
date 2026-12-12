@@ -125,6 +125,17 @@ Quark **сам** отключает часть своих дублей при н
 
 Категория `CREATURE` (животные): `mobcap: 15`, `spawn-interval: 1`. ServerCore сам задаёт лимит и частоту появления животных и перекрывает ванильные 10 штук раз в 400 тиков, поэтому значение должно совпадать с правилом `animalMobCap` у Respawning Animals. Животные появляются каждый тик, как монстры, лимит как у мода по умолчанию.
 
+### `config/spawngroups-common.toml` - свой мод Spawn Groups (10.12.2026)
+
+Животные из модов (Naturalist, Environmental, Critters and Companions и другие, сейчас 41 вид) переносятся из общей категории животных `CREATURE` в отдельную `spawngroups:wildlife`. У ванильных животных свой лимит 15, у животных из модов свой - 10, и они больше не вытесняют друг друга.
+
+- `cap = 10` - лимит животных из модов вокруг игрока;
+- `persistent = false` - как с Respawning Animals: спавн каждый тик, дикие исчезают вдали от игрока; выведенные, прирученные, названные, на поводке и осёдланные остаются;
+- `moveAllModded = true`, `include`, `exclude` - кого переносить: `"мод:моб"`, `"мод:*"`, `"#мод:тег"`;
+- `exclude = ["quark:stoneling"]` - каменный голем Quark спавнится в основном как монстр в пещерах, его не трогаем.
+
+Те же лимит и интервал вписаны в `config/servercore/config.yml` (категория `SPAWNGROUPS_WILDLIFE`): ServerCore задаёт их своим списком. Исходники и сборка - `tools/spawngroups` (`sh tools/spawngroups/build.sh`).
+
 ### Правила мира для Respawning Animals (09.12.2026)
 
 В мире, созданном до установки мода, Respawning Animals сам ставит `persistentAnimals true` и ничего не меняет. Один раз ввести на сервере (лимит `animalMobCap` оставлен по умолчанию, 15):

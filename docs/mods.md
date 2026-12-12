@@ -1,6 +1,6 @@
 # JustModded 1.21.1 - список модов
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 133 файла модов (09.12.2026 добавлены Respawning Animals, ServerCore, Packet Fixer, Create: Power Chip, GPUBooster, Ixeris, BadOptimizations и библиотеки к ним; убран Nostalgic Tweaks)
+Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 134 файла модов (10.12.2026 добавлен свой мод Spawn Groups; 09.12.2026 добавлены Respawning Animals, ServerCore, Packet Fixer, Create: Power Chip, GPUBooster, Ixeris, BadOptimizations и библиотеки к ним; убран Nostalgic Tweaks)
 
 Тематика: **Ванила+ с Create и нотками Minecraft Beta.**
 - **Ванила+** - мир, расширенный в ванильном стиле: моды Team Abnormals (природа, еда, декор), Quark, Supplementaries, Farmer's Delight;
@@ -100,6 +100,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 133 файла модов (0
 | **Buzzier Bees** | Пчёлы, мёд, свечи, новые блоки |
 | **Incubation** | Яйца и всё о них: гнёзда, яичница, омлет |
 | **Pet Cemetery** | Можно воскресить погибших питомцев |
+| **Spawn Groups** (свой мод сборки) | Животные из модов спавнятся в своей категории со своим лимитом и не вытесняют ванильных коров, овец, свиней и кур |
 | **Respawning Animals** [сервер] | Животные появляются и исчезают как монстры (как в Bedrock), поэтому разведанные места не пустеют. Выведенные, прирученные, названные, на поводке и осёдланные остаются навсегда |
 | **Tolerable Creepers** | Взрывы криперов не портят постройки (блоки восстанавливаются), зато появляются "криперята" |
 

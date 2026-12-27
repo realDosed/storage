@@ -9,7 +9,7 @@
 - [justmodded.zip](https://github.com/realDosed/storage/releases/latest/download/justmodded.zip) - для игроков (импорт в MultiMC, Prism, CurseForge или вручную, инструкция внутри);
 - [justmodded_server.zip](https://github.com/realDosed/storage/releases/latest/download/justmodded_server.zip) - для сервера.
 
-Полный архив последнего релиза уже содержит все патчи.
+Полный архив релиза `v7` содержит патчи 1-7. Более новые патчи ставятся поверх него.
 
 ## Патчи
 

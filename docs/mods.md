@@ -1,6 +1,6 @@
 # JustModded 1.21.1 - список модов
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 134 файла модов (10.12.2026 добавлен свой мод Spawn Groups; 09.12.2026 добавлены Respawning Animals, ServerCore, Packet Fixer, Create: Power Chip, GPUBooster, Ixeris, BadOptimizations и библиотеки к ним; убран Nostalgic Tweaks)
+Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 135 (28.12.2026 карта Xaero и Open Parties and Claims заменены на FTB Chunks, FTB Teams и FTB Library; убраны Re-Etched, GPUBooster и ToadLib; 10.12.2026 добавлен свой мод Spawn Groups; 09.12.2026 добавлены Respawning Animals, ServerCore, Packet Fixer, Create: Power Chip, Ixeris, BadOptimizations и библиотеки к ним; убран Nostalgic Tweaks)
 
 Тематика: **Ванила+ с Create и нотками Minecraft Beta.**
 - **Ванила+** - мир, расширенный в ванильном стиле: моды Team Abnormals (природа, еда, декор), Quark, Supplementaries, Farmer's Delight;
@@ -15,7 +15,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 134 файла модов (1
 
 ## 🖥️ Только у игроков (на сервер НЕ ставить)
 
-На выделенный сервер эти 21 мод не нужны, а некоторые из них сломают его запуск:
+На выделенный сервер эти 19 модов не нужны, а некоторые из них сломают его запуск:
 
 - Sodium
 - Sodium Extra
@@ -28,14 +28,12 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 134 файла модов (1
 - Dynamic FPS
 - Particle Rain
 - Cubes Without Borders
-- Xaero's World Map
 - Mouse Tweaks
 - Controlling
 - Searchables
 - Better Advancements
 - Better Advanced Tooltips
 - Neo Language Reload
-- GPUBooster (и его библиотека ToadLib)
 - Ixeris
 - BadOptimizations
 
@@ -134,7 +132,6 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 134 файла модов (1
 | **Etched** | Свои пластинки с музыкой по ссылке, альбомы, проигрыватели |
 | **Mannequins** | Манекены, которым можно задавать позы |
 | **Bone Blocks** | Блоки из костей: полированные костяные блоки, кирпичи, большой череп |
-| **Re-Etched** | Исправления и доработки Etched для 1.21.1 |
 
 ## ✨ Зачарования и магия
 
@@ -165,7 +162,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 134 файла модов (1
 | **KubeJS** | Свои скрипты: менять рецепты, добавлять предметы. Сейчас скриптов нет, только пустые шаблоны |
 | **Locator Bar** | Полоса над хотбаром показывает направление к другим игрокам (как в новых версиях) |
 | **Just Zoom** | Приближение на Z, без подзорной трубы |
-| **Xaero's World Map** [клиент] | Карта мира на M. Метки ставит только Xaero's Minimap, его в сборке нет |
+| **FTB Chunks** | Карта мира на M, миникарта, метки, приваты и прогрузка чанков (без лимита, работает и без игроков в сети). Нужен и игрокам, и серверу |
 
 ## ⚡ Оптимизация и графика
 
@@ -190,7 +187,6 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 134 файла модов (1
 | **Let Me Despawn** | Мобы, подобравшие предметы, снова исчезают и не копятся |
 | **ServerCore** | Оптимизация сервера: меньше подвисаний при загрузке чанков, настройка лимитов мобов |
 | **Packet Fixer** | Убирает ошибки и вылеты из-за слишком больших пакетов (Create, большие постройки) |
-| **GPUBooster** [клиент] | Использует возможности OpenGL 4+ для ускорения отрисовки |
 | **Ixeris** [клиент] | Обрабатывает ввод в отдельном потоке: меньше задержка мыши и клавиш |
 | **BadOptimizations** [клиент] | Мелкие оптимизации: кэш освещения, частицы, отрисовка мобов, всплывающие уведомления |
 | **TabTPS** [сервер] | Показывает TPS и нагрузку сервера в списке игроков (Tab) и командой `/tps`: видно, когда сервер начинает тормозить |
@@ -222,4 +218,4 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · 134 файла модов (1
 | **Player Animator** | Анимации игрока при колдовстве (Iron's Spells) |
 | **Konkrete** | Just Zoom |
 | **Puzzles Lib** | Respawning Animals |
-| **ToadLib** [клиент] | GPUBooster |
+| **FTB Library**, **FTB Teams** | FTB Chunks |

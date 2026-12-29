@@ -9,7 +9,9 @@
 - [justmodded.zip](https://github.com/realDosed/storage/releases/latest/download/justmodded.zip) - для игроков (импорт в MultiMC, Prism, CurseForge или вручную, инструкция внутри);
 - [justmodded_server.zip](https://github.com/realDosed/storage/releases/latest/download/justmodded_server.zip) - для сервера.
 
-Полный архив релиза `v7` содержит патчи 1-7. Более новые патчи ставятся поверх него.
+Полный архив релиза `v11` содержит все патчи по 11-й. Более новые патчи ставятся поверх него.
+
+Если уже играешь и хочешь сохранить карту Xaero, не ставь сборку заново: патч 11 переносит карту в FTB Chunks.
 
 ## Патчи
 

@@ -1,6 +1,6 @@
 # JustModded 1.21.1 - список модов
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 135 (28.12.2026 карта Xaero и Open Parties and Claims заменены на FTB Chunks, FTB Teams и FTB Library; убраны Re-Etched, GPUBooster и ToadLib; 10.12.2026 добавлен свой мод Spawn Groups; 09.12.2026 добавлены Respawning Animals, ServerCore, Packet Fixer, Create: Power Chip, Ixeris, BadOptimizations и библиотеки к ним; убран Nostalgic Tweaks)
+Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 136 (28.12.2026 добавлены Create: Alconautics, Nirvana и свой мод Sable Arrow Fix; карта Xaero и Open Parties and Claims заменены на FTB Chunks, FTB Teams и FTB Library; убраны Re-Etched, GPUBooster и ToadLib; 10.12.2026 добавлен свой мод Spawn Groups; 09.12.2026 добавлены Respawning Animals, ServerCore, Packet Fixer, Create: Power Chip, Ixeris, BadOptimizations и библиотеки к ним; убран Nostalgic Tweaks)
 
 Тематика: **Ванила+ с Create и нотками Minecraft Beta.**
 - **Ванила+** - мир, расширенный в ванильном стиле: моды Team Abnormals (природа, еда, декор), Quark, Supplementaries, Farmer's Delight;
@@ -15,7 +15,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 135
 
 ## 🖥️ Только у игроков (на сервер НЕ ставить)
 
-На выделенный сервер эти 19 модов не нужны, а некоторые из них сломают его запуск:
+На выделенный сервер эти 20 модов не нужны, а некоторые из них сломают его запуск:
 
 - Sodium
 - Sodium Extra
@@ -36,6 +36,9 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 135
 - Neo Language Reload
 - Ixeris
 - BadOptimizations
+- Sable Arrow Fix
+
+**Только на сервере:** Create OBB Collision Crash Fix - защищает от падения сервера при столкновении с движущимися механизмами Create.
 
 **Только на сервер (игрокам по желанию):** TabTPS - показывает нагрузку сервера. В одиночной игре он тоже работает, но игрокам на чужом сервере не нужен.
 
@@ -68,6 +71,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 135
 | **Create Slice & Dice** | Автоматизирует готовку Farmer's Delight с помощью Create |
 | **Create: Copycats+** | Много "копирующих" блоков, которые принимают вид любого блока: ступени, панели, заборы |
 | **Create: Connected** | Полезные мелочи для Create: продвинутые переключатели, цепные конвейеры и прочее |
+| **Create: Alconautics** | Медная винокурня для Create: брага, пар, конденсаторы и самогон |
 | **Create Bits 'n' Bobs** | Декоративные и механические дополнения к Create |
 | **Vista** | Технические блоки: телевизоры, видоискатели, проекторы |
 
@@ -107,6 +111,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 135
 | Мод | Что делает |
 |---|---|
 | **Farmer's Delight** | Готовка: кастрюли, сковородки, разделочная доска, десятки блюд, новые культуры |
+| **Nirvana** | Конопля в ванильном стиле: ткань, мази и прочее |
 | **Neapolitan** | Мороженое, молочные коктейли, торты, ваниль, мята, бананы, обезьяны |
 | **Berry Good** | Ягоды удобнее собирать, новые блюда из ягод |
 | **Abnormals Delight** | Связывает моды Team Abnormals с Farmer's Delight: рецепты, шкафчики, кусочки тортов |
@@ -189,6 +194,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 135
 | **Packet Fixer** | Убирает ошибки и вылеты из-за слишком больших пакетов (Create, большие постройки) |
 | **Ixeris** [клиент] | Обрабатывает ввод в отдельном потоке: меньше задержка мыши и клавиш |
 | **BadOptimizations** [клиент] | Мелкие оптимизации: кэш освещения, частицы, отрисовка мобов, всплывающие уведомления |
+| **Sable Arrow Fix** [клиент] | Свой мод: игра не зависает, когда стрела застряла в физической постройке Sable |
 | **TabTPS** [сервер] | Показывает TPS и нагрузку сервера в списке игроков (Tab) и командой `/tps`: видно, когда сервер начинает тормозить |
 
 ## 📚 Библиотеки (нужны другим модам, сами ничего не добавляют)

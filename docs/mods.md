@@ -1,6 +1,6 @@
 # JustModded 1.21.1 - список модов
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 136 (28.12.2026 добавлены Create: Alconautics, Nirvana и свой мод Sable Arrow Fix; карта Xaero и Open Parties and Claims заменены на FTB Chunks, FTB Teams и FTB Library; убраны Re-Etched, GPUBooster и ToadLib; 10.12.2026 добавлен свой мод Spawn Groups; 09.12.2026 добавлены Respawning Animals, ServerCore, Packet Fixer, Create: Power Chip, Ixeris, BadOptimizations и библиотеки к ним; убран Nostalgic Tweaks)
+Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 136 (29.12.2026 свой мод Sable Arrow Fix заменён общим JustModded Fixes; 28.12.2026 добавлены Create: Alconautics, Nirvana и свой мод Sable Arrow Fix; карта Xaero и Open Parties and Claims заменены на FTB Chunks, FTB Teams и FTB Library; убраны Re-Etched, GPUBooster и ToadLib; 10.12.2026 добавлен свой мод Spawn Groups; 09.12.2026 добавлены Respawning Animals, ServerCore, Packet Fixer, Create: Power Chip, Ixeris, BadOptimizations и библиотеки к ним; убран Nostalgic Tweaks)
 
 Тематика: **Ванила+ с Create и нотками Minecraft Beta.**
 - **Ванила+** - мир, расширенный в ванильном стиле: моды Team Abnormals (природа, еда, декор), Quark, Supplementaries, Farmer's Delight;
@@ -36,7 +36,6 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 136
 - Neo Language Reload
 - Ixeris
 - BadOptimizations
-- Sable Arrow Fix
 
 **Только на сервере:** Create OBB Collision Crash Fix - защищает от падения сервера при столкновении с движущимися механизмами Create.
 
@@ -194,7 +193,7 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21 · файлов модов: 136
 | **Packet Fixer** | Убирает ошибки и вылеты из-за слишком больших пакетов (Create, большие постройки) |
 | **Ixeris** [клиент] | Обрабатывает ввод в отдельном потоке: меньше задержка мыши и клавиш |
 | **BadOptimizations** [клиент] | Мелкие оптимизации: кэш освещения, частицы, отрисовка мобов, всплывающие уведомления |
-| **Sable Arrow Fix** [клиент] | Свой мод: игра не зависает, когда стрела застряла в физической постройке Sable |
+| **JustModded Fixes** | Свой общий мод с исправлениями: электродубинка Power Grid с аккумулятором не тратит прочность и отбрасывает врагов; костная мука тратится на цветы (Buzzier Bees), траву и мицелий (Environmental); игра не зависает от стрел в физических постройках Sable |
 | **TabTPS** [сервер] | Показывает TPS и нагрузку сервера в списке игроков (Tab) и командой `/tps`: видно, когда сервер начинает тормозить |
 
 ## 📚 Библиотеки (нужны другим модам, сами ничего не добавляют)
